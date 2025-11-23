@@ -1,0 +1,786 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\kholuutrubaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\kholuutrubaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|d:\\anh\u01B0\\study\\officialdocuments\\y3_s1\\congcupm\\nh\u00F3m14_\u1EE9ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\ch\u01B0\u01A1ngtr\u00ECnh\\quanlytaichinhcanhan\\quanlytaichinhcanhan\\quanlytaikhoan\\dichvunghiepvubaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\dichvunghiepvubaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\dichvunghiepvutaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\dichvunghiepvutaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\frmtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\frmtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\frmtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\frmtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|d:\\anh\u01B0\\study\\officialdocuments\\y3_s1\\congcupm\\nh\u00F3m14_\u1EE9ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\ch\u01B0\u01A1ngtr\u00ECnh\\quanlytaichinhcanhan\\quanlytaichinhcanhan\\nghiepvuphantichtracuu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\nghiepvuphantichtracuu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\frmdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\frmdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|d:\\anh\u01B0\\study\\officialdocuments\\y3_s1\\congcupm\\nh\u00F3m14_\u1EE9ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\ch\u01B0\u01A1ngtr\u00ECnh\\quanlytaichinhcanhan\\quanlytaichinhcanhan\\reports\\frmbaocaotongthuchi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\reports\\frmbaocaotongthuchi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|d:\\anh\u01B0\\study\\officialdocuments\\y3_s1\\congcupm\\nh\u00F3m14_\u1EE9ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\ch\u01B0\u01A1ngtr\u00ECnh\\quanlytaichinhcanhan\\quanlytaichinhcanhan\\reports\\frmbaocaochitieutheohangmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\reports\\frmbaocaochitieutheohangmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|d:\\anh\u01B0\\study\\officialdocuments\\y3_s1\\congcupm\\nh\u00F3m14_\u1EE9ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\ch\u01B0\u01A1ngtr\u00ECnh\\quanlytaichinhcanhan\\quanlytaichinhcanhan\\quanlyhangmuc\\frmthemdanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlyhangmuc\\frmthemdanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|d:\\anh\u01B0\\study\\officialdocuments\\y3_s1\\congcupm\\nh\u00F3m14_\u1EE9ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\ch\u01B0\u01A1ngtr\u00ECnh\\quanlytaichinhcanhan\\quanlytaichinhcanhan\\quanlyhangmuc\\frmquanlydanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlyhangmuc\\frmquanlydanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|d:\\anh\u01B0\\study\\officialdocuments\\y3_s1\\congcupm\\nh\u00F3m14_\u1EE9ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\ch\u01B0\u01A1ngtr\u00ECnh\\quanlytaichinhcanhan\\quanlytaichinhcanhan\\quanlyhangmuc\\frmquanlydanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlyhangmuc\\frmquanlydanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|d:\\anh\u01B0\\study\\officialdocuments\\y3_s1\\congcupm\\nh\u00F3m14_\u1EE9ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\ch\u01B0\u01A1ngtr\u00ECnh\\quanlytaichinhcanhan\\quanlytaichinhcanhan\\phantichvatracuudulieu\\frmtimkiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\phantichvatracuudulieu\\frmtimkiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|d:\\anh\u01B0\\study\\officialdocuments\\y3_s1\\congcupm\\nh\u00F3m14_\u1EE9ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\ch\u01B0\u01A1ngtr\u00ECnh\\quanlytaichinhcanhan\\quanlytaichinhcanhan\\phantichvatracuudulieu\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\phantichvatracuudulieu\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|d:\\anh\u01B0\\study\\officialdocuments\\y3_s1\\congcupm\\nh\u00F3m14_\u1EE9ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\ch\u01B0\u01A1ngtr\u00ECnh\\quanlytaichinhcanhan\\quanlytaichinhcanhan\\phantichvatracuudulieu\\frmtaobaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\phantichvatracuudulieu\\frmtaobaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|d:\\anh\u01B0\\study\\officialdocuments\\y3_s1\\congcupm\\nh\u00F3m14_\u1EE9ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\ch\u01B0\u01A1ngtr\u00ECnh\\quanlytaichinhcanhan\\quanlytaichinhcanhan\\nghiepvuhangmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\nghiepvuhangmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\frmthongtincanhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\frmthongtincanhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\frmkhoiphucmatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\frmkhoiphucmatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\kholuutrutaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\kholuutrutaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\lopxacthuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\lopxacthuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9D98942-1F43-4971-A0CF-0135DDB7481B}|UnitTestProjectQLTC\\UnitTestProjectQLTC.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\unittestprojectqltc\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9D98942-1F43-4971-A0CF-0135DDB7481B}|UnitTestProjectQLTC\\UnitTestProjectQLTC.csproj|solutionrelative:unittestprojectqltc\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\frmxacthuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\frmxacthuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\frmxacthuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\frmxacthuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\frmdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\frmdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlytaikhoan\\lopketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlytaikhoan\\lopketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlyngansach\\dichvunghiepvungansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlyngansach\\dichvunghiepvungansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlyngansach\\frmngansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlyngansach\\frmngansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlyngansach\\frmngansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlyngansach\\frmngansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlyngansach\\kholuutrungansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlyngansach\\kholuutrungansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlyngansach\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlyngansach\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlyngansach\\comboboxitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlyngansach\\comboboxitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlyngansach\\datagridviewprogresscolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlyngansach\\datagridviewprogresscolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlygiaodich\\frmquanlygiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlygiaodich\\frmquanlygiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlygiaodich\\frmthemgiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlygiaodich\\frmthemgiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlygiaodich\\frmthemgiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlygiaodich\\frmthemgiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlygiaodich\\dichvunghiepvugiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlygiaodich\\dichvunghiepvugiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlygiaodich\\dichvudongbogiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlygiaodich\\dichvudongbogiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlygiaodich\\frmquanlygiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlygiaodich\\frmquanlygiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlygiaodich\\kholuutrugiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlygiaodich\\kholuutrugiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlygiaodich\\thongtingiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlygiaodich\\thongtingiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\quanlygiaodich\\hotromang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\quanlygiaodich\\hotromang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\quanlytaichinhcanhan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491EAE7-ED56-464B-840F-5D7006C4C0E2}|QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan.csproj|solutionrelative:quanlytaichinhcanhan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 269,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NghiepVuPhanTichTraCuu.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\NghiepVuPhanTichTraCuu.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\NghiepVuPhanTichTraCuu.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\NghiepVuPhanTichTraCuu.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\NghiepVuPhanTichTraCuu.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAswKIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:35:06.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmTrangChu.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmTrangChu.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmTrangChu.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmTrangChu.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmTrangChu.cs",
+              "ViewState": "AgIAANkAAAAAAAAAAAAqwPAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:48:37.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmTrangChu.cs [Design]",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmTrangChu.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmTrangChu.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmTrangChu.cs [Design]",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmTrangChu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:40:12.42Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DichVuNghiepVuTaiKhoan.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\DichVuNghiepVuTaiKhoan.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\DichVuNghiepVuTaiKhoan.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\DichVuNghiepVuTaiKhoan.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\DichVuNghiepVuTaiKhoan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:20:18.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DichVuNghiepVuBaoCao.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\DichVuNghiepVuBaoCao.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\DichVuNghiepVuBaoCao.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\DichVuNghiepVuBaoCao.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\DichVuNghiepVuBaoCao.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAwEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:21:43.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KhoLuuTruBaoCao.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\KhoLuuTruBaoCao.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\KhoLuuTruBaoCao.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\KhoLuuTruBaoCao.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\KhoLuuTruBaoCao.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAwFIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:20:47.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmTimKiem.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\PhanTichVaTraCuuDuLieu\\frmTimKiem.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\PhanTichVaTraCuuDuLieu\\frmTimKiem.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\PhanTichVaTraCuuDuLieu\\frmTimKiem.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\PhanTichVaTraCuuDuLieu\\frmTimKiem.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAqwNcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:36:16.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmDoiMatKhau.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDoiMatKhau.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDoiMatKhau.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDoiMatKhau.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDoiMatKhau.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:23:33.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmQuanLyDanhMuc.cs [Design]",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyHangMuc\\frmQuanLyDanhMuc.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyHangMuc\\frmQuanLyDanhMuc.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyHangMuc\\frmQuanLyDanhMuc.cs [Design]",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyHangMuc\\frmQuanLyDanhMuc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:36:42.677Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmQuanLyDanhMuc.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyHangMuc\\frmQuanLyDanhMuc.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyHangMuc\\frmQuanLyDanhMuc.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyHangMuc\\frmQuanLyDanhMuc.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyHangMuc\\frmQuanLyDanhMuc.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAqwJkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:36:42.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmThemDanhMuc.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyHangMuc\\frmThemDanhMuc.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyHangMuc\\frmThemDanhMuc.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyHangMuc\\frmThemDanhMuc.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyHangMuc\\frmThemDanhMuc.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAqwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:36:59.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmBaoCaoChiTieuTheoHangMuc.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\Reports\\frmBaoCaoChiTieuTheoHangMuc.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\Reports\\frmBaoCaoChiTieuTheoHangMuc.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\Reports\\frmBaoCaoChiTieuTheoHangMuc.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\Reports\\frmBaoCaoChiTieuTheoHangMuc.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:37:46.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmBaoCaoTongThuChi.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\Reports\\frmBaoCaoTongThuChi.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\Reports\\frmBaoCaoTongThuChi.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\Reports\\frmBaoCaoTongThuChi.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\Reports\\frmBaoCaoTongThuChi.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAgwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:38:14.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmThongKe.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\PhanTichVaTraCuuDuLieu\\frmThongKe.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\PhanTichVaTraCuuDuLieu\\frmThongKe.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\PhanTichVaTraCuuDuLieu\\frmThongKe.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\PhanTichVaTraCuuDuLieu\\frmThongKe.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAqwJEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:36:01.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmTaoBaoCao.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\PhanTichVaTraCuuDuLieu\\frmTaoBaoCao.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\PhanTichVaTraCuuDuLieu\\frmTaoBaoCao.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\PhanTichVaTraCuuDuLieu\\frmTaoBaoCao.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\PhanTichVaTraCuuDuLieu\\frmTaoBaoCao.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAqwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:35:43.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NghiepVuHangMuc.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\NghiepVuHangMuc.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\NghiepVuHangMuc.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\NghiepVuHangMuc.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\NghiepVuHangMuc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:32:47.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "KhoLuuTruTaiKhoan.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\KhoLuuTruTaiKhoan.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\KhoLuuTruTaiKhoan.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\KhoLuuTruTaiKhoan.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\KhoLuuTruTaiKhoan.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwB4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:19:56.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmKhoiPhucMatKhau.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmKhoiPhucMatKhau.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmKhoiPhucMatKhau.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmKhoiPhucMatKhau.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmKhoiPhucMatKhau.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:24:14.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmThongTinCaNhan.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmThongTinCaNhan.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmThongTinCaNhan.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmThongTinCaNhan.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmThongTinCaNhan.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:28:31.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmDangNhap.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangNhap.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangNhap.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangNhap.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:23:06.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmDangKy.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangKy.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangKy.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangKy.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangKy.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAYwAsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:22:38.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LopXacThuc.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\LopXacThuc.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\LopXacThuc.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\LopXacThuc.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\LopXacThuc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:19:32.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\UnitTestProjectQLTC\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "UnitTestProjectQLTC\\UnitTest1.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\UnitTestProjectQLTC\\UnitTest1.cs",
+              "RelativeToolTip": "UnitTestProjectQLTC\\UnitTest1.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAUwJ0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:45:23.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "frmXacThuc.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmXacThuc.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmXacThuc.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmXacThuc.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmXacThuc.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:30:53.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "frmXacThuc.cs [Design]",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmXacThuc.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmXacThuc.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmXacThuc.cs [Design]",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmXacThuc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:31:35.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frmDoiMatKhau.cs [Design]",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDoiMatKhau.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDoiMatKhau.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDoiMatKhau.cs [Design]",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDoiMatKhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:24:02.787Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "frmDangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangNhap.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangNhap.cs [Design]",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:23:04.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "frmDangKy.cs [Design]",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangKy.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangKy.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangKy.cs [Design]",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\frmDangKy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:22:21.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LopKetNoi.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\LopKetNoi.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\LopKetNoi.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\LopKetNoi.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyTaiKhoan\\LopKetNoi.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:18:42.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DichVuNghiepVuNganSach.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\DichVuNghiepVuNganSach.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\DichVuNghiepVuNganSach.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\DichVuNghiepVuNganSach.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\DichVuNghiepVuNganSach.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAA7wI4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:06:35.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "frmNganSach.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\frmNganSach.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\frmNganSach.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\frmNganSach.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\frmNganSach.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAQwEYBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:00:19.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ComboBoxItem.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\ComboBoxItem.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\ComboBoxItem.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\ComboBoxItem.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\ComboBoxItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:01:45.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\DatabaseConnection.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\DatabaseConnection.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\DatabaseConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:02:14.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "KhoLuuTruNganSach.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\KhoLuuTruNganSach.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\KhoLuuTruNganSach.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\KhoLuuTruNganSach.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\KhoLuuTruNganSach.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAwwLkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:05:55.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "frmNganSach.cs [Design]",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\frmNganSach.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\frmNganSach.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\frmNganSach.cs [Design]",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\frmNganSach.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:00:19.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DataGridViewProgressColumn.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\DataGridViewProgressColumn.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\DataGridViewProgressColumn.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyNganSach\\DataGridViewProgressColumn.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyNganSach\\DataGridViewProgressColumn.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAQwFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:02:33.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DichVuNghiepVuGiaoDich.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\DichVuNghiepVuGiaoDich.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\DichVuNghiepVuGiaoDich.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\DichVuNghiepVuGiaoDich.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\DichVuNghiepVuGiaoDich.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:37:26.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "frmQuanLyGiaoDich.cs [Design]",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmQuanLyGiaoDich.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmQuanLyGiaoDich.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmQuanLyGiaoDich.cs [Design]",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmQuanLyGiaoDich.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:21:23.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "frmQuanLyGiaoDich.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmQuanLyGiaoDich.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmQuanLyGiaoDich.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmQuanLyGiaoDich.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmQuanLyGiaoDich.cs",
+              "ViewState": "AgIAABsBAAAAAAAAAAAQwBgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:21:28.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "frmThemGiaoDich.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmThemGiaoDich.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmThemGiaoDich.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmThemGiaoDich.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmThemGiaoDich.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAcwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:23:16.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DichVuDongBoGiaoDich.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\DichVuDongBoGiaoDich.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\DichVuDongBoGiaoDich.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\DichVuDongBoGiaoDich.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\DichVuDongBoGiaoDich.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:36:46.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "frmThemGiaoDich.cs [Design]",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmThemGiaoDich.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmThemGiaoDich.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmThemGiaoDich.cs [Design]",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\frmThemGiaoDich.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:23:15.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "KhoLuuTruGiaoDich.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\KhoLuuTruGiaoDich.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\KhoLuuTruGiaoDich.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\KhoLuuTruGiaoDich.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\KhoLuuTruGiaoDich.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:34:45.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ThongTinGiaoDich.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\ThongTinGiaoDich.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\ThongTinGiaoDich.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\ThongTinGiaoDich.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\ThongTinGiaoDich.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:38:44.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "HoTroMang.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\HoTroMang.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\HoTroMang.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\HoTroMang.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\QuanLyGiaoDich\\HoTroMang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:35:32.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyTaiChinhCaNhan\\Program.cs",
+              "ToolTip": "D:\\ANh\u01B0\\Study\\OfficialDocuments\\Y3_S1\\CongcuPM\\Nh\u00F3m14_\u1EE8ngd\u1EE5ngqu\u1EA3nl\u00FDchiti\u00EAuc\u00E1nh\u00E2n\\Ch\u01B0\u01A1ngtr\u00ECnh\\QuanLyTaiChinhCaNhan\\QuanLyTaiChinhCaNhan\\Program.cs",
+              "RelativeToolTip": "QuanLyTaiChinhCaNhan\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T13:40:12.706Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 269,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
